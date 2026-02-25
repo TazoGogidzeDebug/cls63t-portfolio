@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tazo | CLS 63 Experience</title>
+<link rel="stylesheet" href="./style.css" />
+<script src="https://unpkg.com/lenis@1.0.29/dist/lenis.min.js"></script>
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loaderCard">
+    <div class="loaderTitle" data-i18n="loadTitle">Loading CLS 63</div>
+    <div class="loaderBar"><div class="loaderFill" id="loaderFill"></div></div>
+    <div class="loaderMeta">
+      <span class="loaderPct" id="loaderPct">0%</span>
+      <span class="loaderHint" data-i18n="loadHint">Preparing experience</span>
+    </div>
+  </div>
+</div>
+
+<nav class="nav" id="nav">
+  <div class="navInner">
+    <div class="brand">Tazo</div>
+    <div class="navLinks">
+      <button class="navBtn" data-go="s1" data-i18n="nav1">Performance</button>
+      <button class="navBtn" data-go="s2" data-i18n="nav2">Details</button>
+      <button class="navBtn" data-go="s3" data-i18n="nav3">CLS Power</button>
+      <button class="navBtn" data-go="s4" data-i18n="nav4">Contact</button>
+    </div>
+  </div>
+
+  <div class="progressWrap">
+    <div class="progressBar" id="progressBar"></div>
+  </div>
+</nav>
+
+<div class="startScreen" id="start">
+  <h1 data-i18n="heroTitle">CLS 63 Experience</h1>
+  <p data-i18n="heroSub">Interactive 3D Portfolio</p>
+  <button class="bigBtn" id="enterBtn" data-i18n="heroBtn">Enter Experience</button>
+</div>
+
+<div class="viewer">
+  <iframe
+    id="sketchfabFrame"
+    frameborder="0"
+    allowfullscreen
+    allow="autoplay; fullscreen"
+    src="https://sketchfab.com/models/bc75a40c9ebb4da6a072a290f037f523/embed?autostart=1&ui_controls=0&ui_infos=0&ui_stop=0"
+    style="width:100%;height:100%;border:none;">
+  </iframe>
+</div>
+
+<div class="overlay"></div>
+
+<div class="topControls">
+  <button class="smallBtn" id="langBtn">KA</button>
+  <button class="smallBtn" id="dragBtn" data-i18n="dragBtn">Drag 3D</button>
+</div>
+
+<div class="hint" id="hint" data-i18n="hint">Scroll to explore</div>
+
+<div class="content" id="content">
+
+  <section class="section" id="s1">
+    <div class="card reveal">
+      <div class="kicker" data-i18n="k1">Performance</div>
+      <h2 data-i18n="t1">Power meets clean design</h2>
+      <p class="desc" data-i18n="d1">I build UI/UX and web experiences that feel fast, smooth, and premium.</p>
+    </div>
+  </section>
+
+  <section class="section" id="s2">
+    <div class="card reveal">
+      <div class="kicker" data-i18n="k2">Details</div>
+      <h2 data-i18n="t2">Focus on the small things</h2>
+      <p class="desc" data-i18n="d2">Micro-interactions, typography, spacing, motion — everything matters.</p>
+    </div>
+  </section>
+
+  <section class="section" id="s3">
+    <div class="card reveal">
+      <div class="kicker" data-i18n="k3">Project</div>
+      <h2 data-i18n="t3">CLS Power</h2>
+      <p class="desc" data-i18n="d3">A clean, cinematic 3D experience focused on a performance sedan.</p>
+
+      <div class="grid oneCol">
+        <div class="project">
+          <h3 data-i18n="csSpec">Key specs</h3>
+          <p data-i18n="csSpecText">V8 power, aggressive stance, premium interior, and refined comfort.</p>
+        </div>
+        <div class="project">
+          <h3 data-i18n="csDetails">Details I highlight</h3>
+          <p data-i18n="csDetailsText">Front lights, wheels & brakes, body lines, and the overall silhouette.</p>
+        </div>
+        <div class="project">
+          <h3 data-i18n="csWhy">Why this project</h3>
+          <p data-i18n="csWhyText">To show my ability to combine UI/UX, typography, motion, and a 3D scene into one premium landing experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="s4">
+    <div class="card reveal">
+      <div class="kicker" data-i18n="k4">Contact</div>
+      <h2 data-i18n="t4">Let’s work together</h2>
+      <p class="desc" data-i18n="d4">Ready for freelance or full-time opportunities.</p>
+      <div class="links">
+
+<a class="btn"
+href="mailto:tazogogidze862@gmail.com"
+data-i18n="email">
+Email
+</a>
+
+<a class="btn"
+href="https://github.com/TazoGogidzeDebug"
+target="_blank"
+rel="noreferrer"    
+data-i18n="github">
+GitHub
+</a>
+
+<a class="btn"
+href="https://instagram.com/_tazogogidze_"
+target="_blank"
+rel="noreferrer"
+data-i18n="instagram">
+Instagram
+</a>
+
+</div>
+    </div>
+  </section>
+
+</div>
+
+<button class="topBtn" id="topBtn" data-i18n="topBtn">Top</button>
+
+<script src="./script.js"></script>
+</body>
+</html>
